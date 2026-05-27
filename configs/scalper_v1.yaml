@@ -1,0 +1,44 @@
+version: 1
+strategy: scalper_v1
+
+symbol: BTC_USDT-PERP
+timeframe: 5m
+context_timeframes: [15m, 1h]
+
+features:
+  vwap_window: 96          # 8h on 5m bars
+  z_lookback: 96
+  atr_period: 14
+  keltner_ema: 20
+  keltner_mult: 2.0
+  rsi_fast: 2
+  rsi_slow: 14
+  htf_ema_period: 50       # on 1h
+  bb_period: 20
+  bb_mult: 2.0
+
+entry:
+  z_entry: 2.0             # |VWAP z-score| threshold
+  rsi_fast_long_max: 10
+  rsi_fast_short_min: 90
+  min_confluence: 2        # of 3 tie-breakers
+
+gates:
+  use_htf_trend: true
+  htf_slope_max_abs: 0.0015   # 1h EMA slope per bar (frac); fade only mild trend
+  use_session_table: true
+  blocked_hours_utc: []        # populated from journal mining
+
+risk:
+  risk_per_trade: 0.005    # 0.5% account
+  sl_atr_mult: 1.2
+  tp_atr_mult: 1.0
+  time_stop_bars: 10
+  max_leverage: 3
+  daily_loss_limit_r: 3.0
+  consec_loss_cooldown: 2
+  cooldown_minutes: 60
+
+costs:
+  taker_fee_bps: 4.0       # one-way (8 bps roundtrip)
+  slippage_bps: 1.5        # one-way
