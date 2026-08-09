@@ -1,0 +1,59 @@
+{
+  "trades": [
+    {
+      "id": "TRD-0001",
+      "symbol": "BTC_USDT",
+      "side": "buy",
+      "price": 68450.25,
+      "quantity": 0.15,
+      "fee": 1.5402,
+      "feeCurrency": "USDT",
+      "executedAt": "2026-05-26T09:14:22Z",
+      "status": "finalised"
+    },
+    {
+      "id": "TRD-0002",
+      "symbol": "ETH_USDT",
+      "side": "sell",
+      "price": 3820.10,
+      "quantity": 2.5,
+      "fee": 4.7751,
+      "feeCurrency": "USDT",
+      "executedAt": "2026-05-26T11:02:47Z",
+      "status": "finalised"
+    },
+    {
+      "id": "TRD-0003",
+      "symbol": "SOL_USDT",
+      "side": "buy",
+      "price": 172.88,
+      "quantity": 25,
+      "fee": 2.1610,
+      "feeCurrency": "USDT",
+      "executedAt": "2026-05-26T15:37:08Z",
+      "status": "finalised"
+    },
+    {
+      "id": "TRD-0004",
+      "symbol": "BTC_USDT",
+      "side": "sell",
+      "price": 68980.00,
+      "quantity": 0.05,
+      "fee": 0.5174,
+      "feeCurrency": "USDT",
+      "executedAt": "2026-05-27T08:21:55Z",
+      "status": "finalised"
+    },
+    {
+      "id": "TRD-0005",
+      "symbol": "ADA_USDT",
+      "side": "buy",
+      "price": 0.4612,
+      "quantity": 5000,
+      "fee": 1.1530,
+      "feeCurrency": "USDT",
+      "executedAt": "2026-05-27T10:48:30Z",
+      "status": "finalised"
+    }
+  ]
+}
