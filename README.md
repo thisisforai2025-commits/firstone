@@ -1,5 +1,21 @@
 # firstone
 
+Consolidated home of the finalised trading strategies.
+
+## Finalised strategies
+
+| Strategy | Where | What it is |
+|---|---|---|
+| BTC perp scalper (v1) | `src/firstone/` | Confluence-scored mean-reversion scalper for BTC perpetual futures, with risk manager, cost-aware backtest engine, and walk-forward validation. Documented below. |
+| Max win rate strategy | `strategy.py` | Standalone multi-indicator confluence engine (`MaxWinRateStrategy`): MA/EMA crossovers, RSI, trend and volatility filters, support/resistance-based stops and targets. |
+| Indian market strategy | `indian_market_strategy.py` | NSE/BSE-specific variant (`IndianMarketStrategy`) extending the win-rate engine with exchange, sector, and circuit-limit awareness. |
+
+Finalised trade records live in `trades.json`.
+
+---
+
+# BTC perp scalper
+
 BTC perpetual-futures scalper with a walk-forward, self-improving learning loop.
 
 ## Honest target profile
