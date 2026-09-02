@@ -118,6 +118,13 @@ PYTHONPATH=scripts python3 scripts/robustness.py
 
 `data/nifty50_daily.csv` is committed, so the two backtest scripts run as-is.
 
+## Visual report
+
+`report/five-red-weeks.html` is a standalone write-up of these results with
+charts (streak survival, forward-return curves, per-event outcomes, and the
+robustness sweep). Open it in a browser — it has no build step and no external
+dependencies beyond web fonts.
+
 ## Layout
 
 ```
@@ -126,6 +133,7 @@ scripts/build_dataset.py  source splice + sanity checks
 scripts/backtest.py       streak detection, forward returns, bootstrap
 scripts/robustness.py     definition / anchor / period sensitivity
 results/                  summary, per-event and robustness tables
+report/five-red-weeks.html  standalone charted write-up
 ```
 
 Not investment advice.
